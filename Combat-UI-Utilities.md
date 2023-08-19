@@ -34,3 +34,18 @@
 ### Clique - https://www.curseforge.com/wow/addons/clique
 > Mouseover casting
 ***
+### DBM/BigWigs - https://www.curseforge.com/wow/addons/deadly-boss-mods or https://www.curseforge.com/wow/addons/big-wigs and https://www.curseforge.com/wow/addons/little-wigs
+> Dungeon/Raid boss mods
+***
+### Heal Prediction Mod - Currently all broken but seems to be built into Shadowed Unit Frames if you use that
+> Heal prediction
+***
+### ThreatPlates - https://www.curseforge.com/wow/addons/tidy-plates-threat-plates
+> Nameplate replacement with threat tracking
+***
+### WeaponSwingTimer - https://www.curseforge.com/wow/addons/weaponswingtimer
+> Track enemy swings to help avoid daze
+***
+### Five Second Rule - https://www.curseforge.com/wow/addons/fivesecondrule
+> Track mana per 5 or energy ticks
+***
