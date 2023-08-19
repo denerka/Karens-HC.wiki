@@ -12,7 +12,7 @@ Fluff UI Addons: https://github.com/denerka/Karens-HC/wiki/UI-%E2%80%90-Fluff
 * This will change often-times incorrect numerical values to generic descriptions instead
 
 ### UnitScan - https://www.curseforge.com/wow/addons/unitscan
-> Visual + Audio alerts when potentially dangerous mobs are nearby
+> Alerts when dangerous mobs are nearby
 1. Install addon
 2. Import UnitScan data through one of these methods:
 * Import this WeakAura:
