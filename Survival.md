@@ -1,4 +1,4 @@
-Survival Addons: <--YOU ARE HERE
+Survival Addons: <-- YOU ARE HERE
 
 Combat UI Addons: https://github.com/denerka/Karens-HC/wiki/UI-%E2%80%90-Combat
 
