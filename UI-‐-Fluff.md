@@ -13,6 +13,10 @@
 
 [CharacterNotes](https://www.curseforge.com/wow/addons/character-notes) - Set color-coded notes for other players to remind you if they were ass or not in the future
 
+[DynamicCam](https://www.curseforge.com/wow/addons/dynamiccam) - Automatic camera adjustments for certain situations (going inside, talking to NPC, casting a spell, etc). Customizable
+
 [EnhancedLoot (WA)](https://wago.io/UihWPxSyL) - Popups when you loot stuff
+
+[Immersion](https://www.curseforge.com/wow/addons/immersion) OR [Storyline](https://www.curseforge.com/wow/addons/storyline) - NPC chat replacement
 
 [Voiceover](https://www.curseforge.com/wow/addons/voiceover) + [Voiceover-Sounds](https://github.com/mrthinger/wow-voiceover/releases/tag/v1.4.1) - Voice-acted quests and NPCs
