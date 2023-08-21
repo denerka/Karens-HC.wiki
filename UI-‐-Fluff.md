@@ -15,7 +15,7 @@
 
 [DynamicCam](https://www.curseforge.com/wow/addons/dynamiccam) - Automatic camera adjustments for certain situations (going inside, talking to NPC, casting a spell, etc). Customizable
 
-[EnhancedLoot (WA)](https://wago.io/UihWPxSyL) - Popups when you loot stuff
+[Enhanced Loot (WA)](https://wago.io/UihWPxSyL) - Popups when you loot stuff
 
 [Immersion](https://www.curseforge.com/wow/addons/immersion) OR [Storyline](https://www.curseforge.com/wow/addons/storyline) - NPC chat replacement
 
