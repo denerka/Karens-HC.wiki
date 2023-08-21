@@ -42,7 +42,7 @@
 >```
 ><u>Required if using my profile:</u> [Download this](https://github.com/denerka/Karens-HC/blob/main/DF_skin.tga) to \\_classic_era\Interface\HERE
 
--?- [Gathermate2](https://www.curseforge.com/wow/addons/gathermate2-classic) + [Gathermate2 Data](https://www.curseforge.com/wow/addons/gathermate2-data-wowhead-classic) + [Routes](https://www.curseforge.com/wow/addons/routes) + [FarmHUD](https://www.curseforge.com/wow/addons/farmhud) - Combination of addons for gathering professions
+[Gathermate2](https://www.curseforge.com/wow/addons/gathermate2-classic) + [Gathermate2 Data](https://www.curseforge.com/wow/addons/gathermate2-data-wowhead-classic) + [Routes](https://www.curseforge.com/wow/addons/routes) + [FarmHUD](https://www.curseforge.com/wow/addons/farmhud) - Combination of addons for gathering professions
 
 [ItemRack](https://www.curseforge.com/wow/addons/itemrack-classic) - Save and swap gear sets
 
