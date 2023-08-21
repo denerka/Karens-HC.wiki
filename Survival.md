@@ -8,10 +8,8 @@ Non-Combat UI Addons: https://github.com/denerka/Karens-HC/wiki/UI-%E2%80%90-Non
 
 Fluff UI Addons: https://github.com/denerka/Karens-HC/wiki/UI-%E2%80%90-Fluff
 ***
-## [ClassicBestiary](https://www.curseforge.com/wow/addons/classicbestiary)
-> Mob abilities display in their tooltip
-1. Optional: Download [this file](https://github.com/denerka/Karens-HC/files/12384662/db.txt) to \\_classic_era\Interface\AddOns\ClassicBestiary\HERE and change extension from .txt to .lua
-* This will change often-times incorrect numerical values to generic descriptions instead
+## [ClassicBestiary](https://www.curseforge.com/wow/addons/classicbestiary) - Mob abilities in their tooltip
+Optional: Download [this file](https://github.com/denerka/Karens-HC/files/12384662/db.txt) to \\_classic_era\Interface\AddOns\ClassicBestiary\HERE and change extension from .txt to .lua. This removes (oftentimes incorrect) specific numeric info in favor of generic descriptions.
 
 ## UnitScan - https://www.curseforge.com/wow/addons/unitscan
 > Alerts when dangerous mobs are nearby
