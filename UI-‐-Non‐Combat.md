@@ -6,8 +6,6 @@
 * [Fluff Addons](https://github.com/denerka/Karens-HC/wiki/UI-%E2%80%90-Fluff)
 ***
 
-## Random stuff
-
 [AtlasLoot Classic](https://www.curseforge.com/wow/addons/atlaslootclassic) - Loot drop browser
 
 [BasicChatMods](https://www.curseforge.com/wow/addons/basic-chat-mods) - Cleans up chat
