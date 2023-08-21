@@ -69,6 +69,6 @@
 
 -X- [TinyPad](https://www.curseforge.com/wow/addons/tinypad) - Create and save notes
 
--X- [TradeSkillMaster (TSM)](https://www.tradeskillmaster.com/) - Economy/auction house addon and apphelper program
+-?- [TradeSkillMaster (TSM)](https://www.tradeskillmaster.com/) - Economy/auction house addon and apphelper program
 
 [WhatsTraining](https://www.curseforge.com/wow/addons/whats-training) - See what you can train and when
