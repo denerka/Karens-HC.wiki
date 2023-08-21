@@ -7,7 +7,7 @@
 ***
 ## Alerts/Warnings
 
-**[AoE Taunt Highlight (WA)](https://wago.io/gqOZeHYia)** - Highlights raid frame when Challenging Shout/Roar is used
+[AoE Taunt Highlight (WA)](https://wago.io/gqOZeHYia) - Highlights raid frame when Challenging Shout/Roar is used
 
 [DBM](https://www.curseforge.com/wow/addons/deadly-boss-mods) OR [BigWigs](https://www.curseforge.com/wow/addons/big-wigs) + [LittleWigs](https://www.curseforge.com/wow/addons/little-wigs) -  Dungeon/raid boss mods
 
