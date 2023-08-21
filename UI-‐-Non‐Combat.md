@@ -1,10 +1,9 @@
-Survival Addons: https://github.com/denerka/Karens-HC/wiki/Survival
+# Table of Contents
 
-Combat UI Addons: https://github.com/denerka/Karens-HC/wiki/UI-%E2%80%90-Combat
-
-Non-Combat UI Addons: <-- YOU ARE HERE
-
-Fluff UI Addons: https://github.com/denerka/Karens-HC/wiki/UI-%E2%80%90-Fluff
+* [Required Survival Addons](https://github.com/denerka/Karens-HC/wiki/Survival)
+* [Combat Addons](https://github.com/denerka/Karens-HC/wiki/UI-%E2%80%90-Combat)
+* Standard Addons
+* [Fluff Addons](https://github.com/denerka/Karens-HC/wiki/UI-%E2%80%90-Fluff)
 ***
 
 ## Random stuff
