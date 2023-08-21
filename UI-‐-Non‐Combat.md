@@ -50,7 +50,7 @@
 
 [LeatrixMaps](https://www.curseforge.com/wow/addons/leatrix-maps-classic) - Better world map
 
--X- [LogoutSkips](https://www.curseforge.com/wow/addons/logoutskips) - Overlay on world map that shows logout skip destinations
+[LogoutSkips](https://www.curseforge.com/wow/addons/logoutskips) - Overlay on world map that shows logout skip destinations
 
 [MacroManager](https://www.curseforge.com/wow/addons/macromanager) - Better macro management, can share by shift+click in chat
 
@@ -67,7 +67,7 @@
 [RestedXP](https://www.ownedcore.com/forums/wow-classic/wow-classic-guides/974853-r-st-dxp-classic-wrath.html) - Quest guide
 >![image](https://github.com/denerka/Karens-HC/assets/77639472/85f3ab2f-1d71-4a4b-b505-f909d32888af)
 
--?- [TinyPad](https://www.curseforge.com/wow/addons/tinypad) - Create and save notes
+-X- [TinyPad](https://www.curseforge.com/wow/addons/tinypad) - Create and save notes
 
 -X- [TradeSkillMaster (TSM)](https://www.tradeskillmaster.com/) - Economy/auction house addon and apphelper program
 
