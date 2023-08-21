@@ -49,7 +49,7 @@ Weapon/Shield Swap Macro (Macro) - Simulates clicking an action bar button for e
 -X- Any Heal Prediction Mod - Shows incoming heals from others on raid frames
 All standalones are currently broken, but it seems to be included with Shadowed Unit Frames and maybe others
 
-[LeatrixPlus](https://www.curseforge.com/wow/addons/leatrix-plus-classic) - Max camera distance and a million other useful things
+[LeatrixPlus](https://www.curseforge.com/wow/addons/leatrix-plus-classic) - Max camera distance, block duels/mak'goras and a million other useful things
 
 MP5/Five Second Rule (WA) - Tracks five second rule and regen ticks, also included energy regen tick tracker
 >MP5 + Five Second Rule:
