@@ -13,7 +13,11 @@
 
 [Defensive Cooldowns on RaidFrames (WA)](https://wago.io/BAxOS8q9f) - Shows active defensive icons on raid frames (like Ice Block/Barkskin/etc)
 
+[Healer Protection](https://www.curseforge.com/wow/addons/healerprotection) - Announces in party chat when you are low on mana or have aggro
+
 [LoseControl](https://www.curseforge.com/wow/addons/losecontrol) - Player + party icons/durations when CCd
+
+[LossofControlMessages](https://www.curseforge.com/wow/addons/lossofcontrolmessages) - Announces in party chat when you are CCd
 
 [nanShield (WA)](https://wago.io/6HHBMDHTD) - Shows rermaining absorbs/current values on you (like Power Word: Shield/Fire Protection Potion/etc)
 
