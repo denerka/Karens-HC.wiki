@@ -13,7 +13,7 @@
 >
 >[Masque](https://www.curseforge.com/wow/addons/masque) + [Masque (Retina)](https://www.curseforge.com/wow/addons/masque-retina) + Two upscaled side-gryphon WeakAuras below + XP bar WeakAura below
 >
->Side Gryphons, [download this](https://github.com/denerka/Karens-HC/blob/main/action_bar_gryphon.tga) to \\_classic_era_\Interface\HERE and import both WeakAuras
+>Side Gryphons, [download this](https://github.com/denerka/Karens-HC/blob/main/action_bar_gryphon.tga) to \\_classic_era\Interface\HERE and import both WeakAuras
 >```
 >!WA:2!Dj5ZUnTtqC8ukIICriihQqCkIdvuPsfQ)O9mXP2TfL2eTX8pjKs31ES9co7An760goHIes)oWP8iKdCIt(rGBCZkING(i0Na21PQcHp4D2DN)857m7k(nh1mQz0)3cVOxCSc0BVkozP1wLuryQe7l5cnRJ3PbEeKgQ5sHAFIstrTdlMl4QuhxZI2zQg5jjaQU)M41MF3vpjhClmxFzHcgsZoNorPXc4Slvfmymi0dkIJ5xuoSt7bbdhe0MeqQpFEhPiIxxVB8TpcgFjd671T7uvoKLDCKYzQn12ACw19y5z0jase0rGYzEeWmPpWabEKx3((VU7ScX1W5K)qREgdbl3FImc(rJRmYfqbn7ngLyk(xNPGS46Uq1Tn5tr1fivdPtrPMAXBL5g8iqIL0hVr16lmBz0WpLGYcrelf4jP6FXQDhsDZK0iFMMMz0ZgKrfzAUJRrlHBuTPdjmJQuwlxf)ZG14knCHPKWBrAUfr2jhti9iSrCeLyA(dwoN8rJIR)v6g8c3cTwk2DV5ynx1nGRZZmMPYr2mrC76D6bvppV1XwnhtdHpSCcpKrXHj4K8uPyhDcLqZYtPRoxldhVSTC3T)2t4r5pQDT)UuS1ZA1fI1ToCzuKZ5r60JE57BSYxA04wLXwYgOnDo66x9xeBjRCGxxVob(K2N4TBbpQ8)4929Pi8X8TqwOueZtmngzMeF1QMVf0cTj8E51VnCMhEZ7eNsUiwIJQhloZOc(sZ9RUJ)pbQYcais0PRvTURqkGfr2zPvW23POcS5sn16QfSQdChr5c)QoMaQoOYRYV6qZ6A)7jnvK92zVD2V54F)U)a
 >```
