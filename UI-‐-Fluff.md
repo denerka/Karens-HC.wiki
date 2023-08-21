@@ -19,4 +19,10 @@
 
 [Immersion](https://www.curseforge.com/wow/addons/immersion) OR [Storyline](https://www.curseforge.com/wow/addons/storyline) - NPC chat replacement
 
+[Masque](https://www.curseforge.com/wow/addons/masque) + [Any of the skins](https://legacy.curseforge.com/wow/addons/masque/relations/dependents?page=2) - Skins all action bars, buffs/debuffs, icons, etc
+
+[Narcissus](https://www.curseforge.com/wow/addons/narcissus-classic) - Replaces standard character window
+
+[SexyMap](https://www.curseforge.com/wow/addons/sexymap) - Cleaner minimap
+
 [Voiceover](https://www.curseforge.com/wow/addons/voiceover) + [Voiceover-Sounds](https://github.com/mrthinger/wow-voiceover/releases/tag/v1.4.1) - Voice-acted quests and NPCs
