@@ -6,8 +6,7 @@
 * [Fluff Addons](https://github.com/denerka/Karens-HC/wiki/UI-%E2%80%90-Fluff)
 ***
 
--?- [Atlas](https://www.curseforge.com/wow/addons/atlas) + [AtlasQuest](https://www.curseforge.com/wow/addons/atlas-quest-fan-update) - Dungeon maps and dungeon quests
->This might require [Atlas Classic WoW](https://www.curseforge.com/wow/addons/atlas-classicwow) too for the map module, I'm not sure
+-?- [Atlas](https://www.curseforge.com/wow/addons/atlas) + [Atlas Classic WoW](https://www.curseforge.com/wow/addons/atlas-classicwow) + [AtlasQuest](https://www.curseforge.com/wow/addons/atlas-quest-fan-update) - Dungeon maps and dungeon quests
 
 [AtlasLoot Classic](https://www.curseforge.com/wow/addons/atlaslootclassic) - Loot drop browser
 
