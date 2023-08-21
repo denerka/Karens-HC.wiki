@@ -13,7 +13,7 @@
 [Bartender4](https://www.curseforge.com/wow/addons/bartender4) - Action bars (and others) can be permanently moved
 ><u>Optional:</u> Styling intended for centered bars:
 >
->[Masque](https://www.curseforge.com/wow/addons/masque) + [Masque (Retina)](https://www.curseforge.com/wow/addons/masque-retina) + Two upscaled side-gryphon WeakAuras below + XP bar WeakAura below
+>[Masque](https://www.curseforge.com/wow/addons/masque) + [Masque (Retina)](https://www.curseforge.com/wow/addons/masque-retina) + Two upscaled side-gryphon WeakAuras below + XP bar WeakAura below + [Upscaled Clean Icons](https://github.com/AcidWeb/Clean-Icons-Mechagnome-Edition/releases/tag/10.1.5.50401-V4-1)
 >
 >Side Gryphons, [download this](https://github.com/denerka/Karens-HC/blob/main/action_bar_gryphon.tga) to \\_classic_era\Interface\HERE and import both WeakAuras
 >```
