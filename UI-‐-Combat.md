@@ -19,7 +19,7 @@
 
 -?- [LossofControlMessages](https://www.curseforge.com/wow/addons/lossofcontrolmessages) - Announces in party chat when you are CCd
 
--?- [nanShield (WA)](https://wago.io/6HHBMDHTD) - Shows rermaining absorbs/current values on you (like Power Word: Shield/Fire Protection Potion/etc)
+[nanShield (WA)](https://wago.io/6HHBMDHTD) - Shows rermaining absorbs/current values on you (like Power Word: Shield/Fire Protection Potion/etc)
 
 [OmniCD](https://www.curseforge.com/wow/addons/omnicd) - Track party cooldowns
 
