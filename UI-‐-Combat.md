@@ -23,6 +23,9 @@
 
 [OmniCD](https://www.curseforge.com/wow/addons/omnicd) - Track party cooldowns
 
+-X- Party Castbars (WA) - Overlays party castbars onto their raid frame, but only if they are casting an important spell (i.e. heals)
+>Not Available Yet
+
 [Target's Movement Speed (WA)](https://wago.io/mW_1AIP_y) - Display target's current movement speed percent (base speed = 100%)
 
 [WeaponSwingTimer](https://www.curseforge.com/wow/addons/weaponswingtimer) - Track player and target swings to avoid daze
