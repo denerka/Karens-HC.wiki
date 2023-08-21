@@ -7,19 +7,19 @@
 ***
 ## Alerts/Warnings
 
-[AoE Taunt Highlight (WA)](https://wago.io/gqOZeHYia) - Highlights raid frame when Challenging Shout/Roar is used
+-?- [AoE Taunt Highlight (WA)](https://wago.io/gqOZeHYia) - Highlights raid frame when Challenging Shout/Roar is used
 
 [DBM](https://www.curseforge.com/wow/addons/deadly-boss-mods) OR [BigWigs](https://www.curseforge.com/wow/addons/big-wigs) + [LittleWigs](https://www.curseforge.com/wow/addons/little-wigs) -  Dungeon/raid boss mods
 
 [Defensive Cooldowns on RaidFrames (WA)](https://wago.io/BAxOS8q9f) - Shows active defensive icons on raid frames (like Ice Block/Barkskin/etc)
 
-[Healer Protection](https://www.curseforge.com/wow/addons/healerprotection) - Announces in party chat when you are low on mana or have aggro
+-?- [Healer Protection](https://www.curseforge.com/wow/addons/healerprotection) - Announces in party chat when you are low on mana or have aggro
 
 [LoseControl](https://www.curseforge.com/wow/addons/losecontrol) - Player + party icons/durations when CCd
 
-[LossofControlMessages](https://www.curseforge.com/wow/addons/lossofcontrolmessages) - Announces in party chat when you are CCd
+-?- [LossofControlMessages](https://www.curseforge.com/wow/addons/lossofcontrolmessages) - Announces in party chat when you are CCd
 
-[nanShield (WA)](https://wago.io/6HHBMDHTD) - Shows rermaining absorbs/current values on you (like Power Word: Shield/Fire Protection Potion/etc)
+-?- [nanShield (WA)](https://wago.io/6HHBMDHTD) - Shows rermaining absorbs/current values on you (like Power Word: Shield/Fire Protection Potion/etc)
 
 [OmniCD](https://www.curseforge.com/wow/addons/omnicd) - Track party cooldowns
 
@@ -43,7 +43,7 @@ Weapon/Shield Swap Macro (Macro) - Simulates clicking an action bar button for e
 
 ## UI Changes
 
-Any Heal Prediction Mod - Shows incoming heals from others on raid frames
+-X- Any Heal Prediction Mod - Shows incoming heals from others on raid frames
 All standalones are currently broken, but it seems to be included with Shadowed Unit Frames and maybe others
 
 [LeatrixPlus](https://www.curseforge.com/wow/addons/leatrix-plus-classic) - Max camera distance and a million other useful things
