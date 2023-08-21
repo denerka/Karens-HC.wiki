@@ -8,7 +8,7 @@
 
 [AutoBiographer](https://www.curseforge.com/wow/addons/autobiographer) - Records everything you do, can watch a replay of your journey on world map
 
-[CleanIcons]() - Upscales all of the icons in the game
+[CleanIcons](https://github.com/AcidWeb/Clean-Icons-Mechagnome-Edition/releases/tag/10.1.5.50401-V4-1) - Upscales all of the icons in the game
 ><u>Required:</u> Install to \\_classic_era\Interface\HERE
 
 [CharacterNotes](https://www.curseforge.com/wow/addons/character-notes) - Set color-coded notes for other players to remind you if they were ass or not in the future
