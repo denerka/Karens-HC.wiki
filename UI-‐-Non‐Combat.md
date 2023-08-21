@@ -26,6 +26,8 @@
 
 [ItemRack](https://www.curseforge.com/wow/addons/itemrack-classic) - Save and swap gear sets
 
+[ItemTooltipProfessionIcons](https://www.curseforge.com/wow/addons/itemtooltipprofessionicons) - Items used in a profession recipe have those professions' icons in their tooltip
+
 [LeatrixMaps](https://www.curseforge.com/wow/addons/leatrix-maps-classic) - Better world map
 
 [LogoutSkips](https://www.curseforge.com/wow/addons/logoutskips) - Overlay on world map that shows logout skip destinations
