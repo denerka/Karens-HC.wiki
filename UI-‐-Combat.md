@@ -21,7 +21,7 @@ Fluff UI Addons: https://github.com/denerka/Karens-HC/wiki/UI-%E2%80%90-Fluff
 > Visual popups + timers when you or party are CC'd
 
 ### nanShield - https://wago.io/6HHBMDHTD
-> WeakAura import that visually shows all active absorbs on you (like Power Word: Shield and Fire Protection Potion)
+> WeakAura import that shows all absorbs and their remaining values on you (like Power Word: Shield and Fire Protection Potion)
 
 ### OmniCD - https://www.curseforge.com/wow/addons/omnicd
 > Track party CDs like BoP/Lay On Hands, Nature's Swiftness, etc
