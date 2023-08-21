@@ -1,12 +1,9 @@
 # Table of Contents
 
-Survival Addons: <-- YOU ARE HERE
-
-Combat UI Addons: https://github.com/denerka/Karens-HC/wiki/UI-%E2%80%90-Combat
-
-Non-Combat UI Addons: https://github.com/denerka/Karens-HC/wiki/UI-%E2%80%90-Non%E2%80%90Combat
-
-Fluff UI Addons: https://github.com/denerka/Karens-HC/wiki/UI-%E2%80%90-Fluff
+* Survival Addons: <-- YOU ARE HERE
+* [Combat Addons](https://github.com/denerka/Karens-HC/wiki/UI-%E2%80%90-Combat)
+* [Standard Addons](https://github.com/denerka/Karens-HC/wiki/UI-%E2%80%90-Non%E2%80%90Combat)
+* [Fluff Addons](https://github.com/denerka/Karens-HC/wiki/UI-%E2%80%90-Fluff)
 ***
 ## [ClassicBestiary](https://www.curseforge.com/wow/addons/classicbestiary) - Mob abilities in their tooltip
 <u>Optional:</u> Download [this file](https://github.com/denerka/Karens-HC/files/12384662/db.txt) to \\_classic_era\Interface\AddOns\ClassicBestiary\HERE and change extension from .txt to .lua. This removes (oftentimes incorrect) specific numeric info in favor of generic descriptions.
