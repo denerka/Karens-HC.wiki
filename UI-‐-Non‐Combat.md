@@ -9,7 +9,9 @@
 [AtlasLoot Classic](https://www.curseforge.com/wow/addons/atlaslootclassic) - Loot drop browser
 
 [Bartender4](https://www.curseforge.com/wow/addons/bartender4) - Action bars (and others) can be permanently moved
-><u>Optional:</u> Styling intended for centered bars: [Masque](https://www.curseforge.com/wow/addons/masque) + [Masque (Retina)](https://www.curseforge.com/wow/addons/masque-retina) + Two upscaled side-gryphon WeakAuras below + XP bar WeakAura below
+><u>Optional:</u> Styling intended for centered bars:
+
+[Masque](https://www.curseforge.com/wow/addons/masque) + [Masque (Retina)](https://www.curseforge.com/wow/addons/masque-retina) + Two upscaled side-gryphon WeakAuras below + XP bar WeakAura below
 >
 >Side Gryphons, [download this](https://github.com/denerka/Karens-HC/blob/main/action_bar_gryphon.tga) to \\_classic_era_\Interface\HERE and import both WeakAuras
 >```
