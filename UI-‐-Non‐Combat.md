@@ -14,6 +14,8 @@
 
 [BuffOwner](https://www.curseforge.com/wow/addons/buff-owner) - Shows who is supplying a given buff in the tooltip
 
+[DejaCharacterStats](https://www.curseforge.com/wow/addons/dejaclassicstats) - See more in-depth character stats
+
 [Details](https://www.curseforge.com/wow/addons/details) - DPS meter
 ><u>Optional:</u> Import string for my profile:
 >```
