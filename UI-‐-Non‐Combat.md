@@ -56,6 +56,8 @@
 
 -X- [MobInfo2](https://www.curseforge.com/wow/addons/mobinfo2) - Tracks mob kill/loot/etc stats
 
+[Noteworthy II](https://www.curseforge.com/wow/addons/noteworthy-ii) - Create and save notes with reminders
+
 -?- [OpenSesame](https://www.curseforge.com/wow/addons/open-sesame) - Auto opens containers in inventory (at least tries to)
 
 [OPie](https://www.curseforge.com/wow/addons/opie) - Customizable hotkey ping wheel
@@ -66,8 +68,6 @@
 
 [RestedXP](https://www.ownedcore.com/forums/wow-classic/wow-classic-guides/974853-r-st-dxp-classic-wrath.html) - Quest guide
 >![image](https://github.com/denerka/Karens-HC/assets/77639472/85f3ab2f-1d71-4a4b-b505-f909d32888af)
-
--X- [TinyPad](https://www.curseforge.com/wow/addons/tinypad) - Create and save notes
 
 -?- [TradeSkillMaster (TSM)](https://www.tradeskillmaster.com/) - Economy/auction house addon and apphelper program
 
