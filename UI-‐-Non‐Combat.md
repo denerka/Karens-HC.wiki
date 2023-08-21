@@ -6,6 +6,9 @@
 * [Fluff Addons](https://github.com/denerka/Karens-HC/wiki/UI-%E2%80%90-Fluff)
 ***
 
+[Atlas](https://www.curseforge.com/wow/addons/atlas) + [AtlasQuest](https://www.curseforge.com/wow/addons/atlas-quest-fan-update) - Dungeon maps and dungeon quests
+>This might require [Atlas Classic WoW](https://www.curseforge.com/wow/addons/atlas-classicwow) too for the map module, I'm not sure
+
 [AtlasLoot Classic](https://www.curseforge.com/wow/addons/atlaslootclassic) - Loot drop browser
 
 [Bartender4](https://www.curseforge.com/wow/addons/bartender4) - Action bars (and others) can be permanently moved
@@ -53,11 +56,15 @@
 
 [MacroManager](https://www.curseforge.com/wow/addons/macromanager) - Better macro management, can share by shift+click in chat
 
+[MobInfo2](https://www.curseforge.com/wow/addons/mobinfo2) - Tracks mob kill/loot/etc stats
+
 [OpenSesame](https://www.curseforge.com/wow/addons/open-sesame) - Auto opens containers in inventory (at least tries to)
 
 [OPie](https://www.curseforge.com/wow/addons/opie) - Customizable hotkey ping wheel
 
 [Questie](https://www.curseforge.com/wow/addons/questie) - Quest objectives on map
+
+[RankSentinel](https://www.curseforge.com/wow/addons/ranksentinel) Yells at you (or party members) if they're using wrong ranks of spells
 
 [RestedXP](https://www.ownedcore.com/forums/wow-classic/wow-classic-guides/974853-r-st-dxp-classic-wrath.html) - Quest guide
 >![image](https://github.com/denerka/Karens-HC/assets/77639472/85f3ab2f-1d71-4a4b-b505-f909d32888af)
