@@ -10,6 +10,8 @@
 >
 >This removes (oftentimes incorrect) specific numeric info in favor of generic descriptions.
 
+[Deathlog](https://www.curseforge.com/wow/addons/deathlog) - Heatmap of most common death locations and warnings when you approach them. Also tries to do death announcements
+
 [UnitScan](https://www.curseforge.com/wow/addons/unitscan) - Alerts for nearby dangerous mobs
 ><u>Required:</u> Import mob data through ONE of the following methods, then confirm with /unitscan in-game:
 >* Import this WeakAura, /reload, then disable/delete the WeakAura:
