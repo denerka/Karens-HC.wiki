@@ -19,7 +19,7 @@
 
 [Enhanced Loot (WA)](https://wago.io/UihWPxSyL) - Popups when you loot stuff
 
-[Immersion](https://www.curseforge.com/wow/addons/immersion) OR -X- [Storyline](https://www.curseforge.com/wow/addons/storyline) - NPC chat replacement
+[Immersion](https://www.curseforge.com/wow/addons/immersion) OR [Storyline](https://www.curseforge.com/wow/addons/storyline) - NPC chat replacement
 
 [Masque](https://www.curseforge.com/wow/addons/masque) + [Any of the skins](https://legacy.curseforge.com/wow/addons/masque/relations/dependents?page=2) - Skins all action bars, buffs/debuffs, icons, etc
 
