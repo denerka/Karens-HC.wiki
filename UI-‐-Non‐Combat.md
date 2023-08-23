@@ -10,6 +10,8 @@
 
 [AtlasLoot Classic](https://www.curseforge.com/wow/addons/atlaslootclassic) - Loot drop browser
 
+-?- [Bagnon](https://www.curseforge.com/wow/addons/bagnon) OR [Combuctor](https://www.curseforge.com/wow/addons/combuctor) OR [AdiBags](https://www.curseforge.com/wow/addons/adibags) OR [ArkInventory](https://www.curseforge.com/wow/addons/ark-inventory) - Bag addons
+
 [Bartender4](https://www.curseforge.com/wow/addons/bartender4) - Action bars (and others) can be permanently moved
 ><u>Optional:</u> Styling intended for centered bars:
 >
@@ -46,7 +48,7 @@
 
 [Gathermate2](https://www.curseforge.com/wow/addons/gathermate2-classic) + [Gathermate2 Data](https://www.curseforge.com/wow/addons/gathermate2-data-wowhead-classic) + [Routes](https://www.curseforge.com/wow/addons/routes) + [FarmHUD](https://www.curseforge.com/wow/addons/farmhud) - Combination of addons for gathering professions
 
--X- [GBankClassic](https://www.curseforge.com/wow/addons/gbankclassic-revived) - Shared pool of bank alts
+-?- [GBankClassic](https://www.curseforge.com/wow/addons/gbankclassic-revived) - Shared pool of bank alts
 ><u>Required:</u> Have "gbank" in one of your guild notes and then go into Interface > AddOns > GBankClassic (expand) > Check Contribute
 
 [ItemRack](https://www.curseforge.com/wow/addons/itemrack-classic) - Save and swap gear sets
