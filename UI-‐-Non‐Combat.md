@@ -46,6 +46,9 @@
 
 [Gathermate2](https://www.curseforge.com/wow/addons/gathermate2-classic) + [Gathermate2 Data](https://www.curseforge.com/wow/addons/gathermate2-data-wowhead-classic) + [Routes](https://www.curseforge.com/wow/addons/routes) + [FarmHUD](https://www.curseforge.com/wow/addons/farmhud) - Combination of addons for gathering professions
 
+-X- [GBankClassic](https://www.curseforge.com/wow/addons/gbankclassic-revived) - Shared pool of bank alts
+><u>Required:</u> Have "gbank" in one of your guild notes and then go into Interface > AddOns > GBankClassic (expand) > Check Contribute
+
 [ItemRack](https://www.curseforge.com/wow/addons/itemrack-classic) - Save and swap gear sets
 
 [ItemTooltipProfessionIcons](https://www.curseforge.com/wow/addons/itemtooltipprofessionicons) - Items used in a profession recipe have those professions' icons in their tooltip
