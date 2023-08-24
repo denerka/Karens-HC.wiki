@@ -13,7 +13,7 @@
 [CleanIcons](https://github.com/AcidWeb/Clean-Icons-Mechagnome-Edition/releases/tag/10.1.5.50401-V4-1) - Upscales all of the icons in the game
 ><u>Required:</u> Install to \\_classic_era\Interface\HERE
 
-[CharacterNotes](https://www.curseforge.com/wow/addons/character-notes) - Set color-coded notes for other players to remind you if they were ass or not in the future
+[CharacterNotes](https://www.curseforge.com/wow/addons/character-notes) - Set color-coded notes for other players to remind you if they were ass or not in the future. Notes show up in tooltips, when grouping with them, etc.
 
 [DynamicCam](https://www.curseforge.com/wow/addons/dynamiccam) - Automatic camera adjustments for certain situations (going inside, talking to NPC, casting a spell, etc). Customizable
 
